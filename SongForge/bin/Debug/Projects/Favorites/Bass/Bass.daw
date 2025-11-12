@@ -1,0 +1,4 @@
+00:00:09:140,120,100
+Track1,Recording,00:00:09:140,mute,100,track1-1.wav
+Track2,Recording,00:00:07:690,unmute,100,track2-1.wav
+Track3,Synthesizer,00:00:00:000,unmute,100,

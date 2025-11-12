@@ -1,0 +1,600 @@
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\libmp3lame.32.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\libmp3lame.64.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\MusicCreate.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\MusicCreate.exe
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\MusicCreate.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\Microsoft.Win32.Registry.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.Asio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.Core.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.Lame.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.Midi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.Wasapi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.WinForms.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.WinMM.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Buffers.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.IO.Pipelines.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Memory.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Numerics.Vectors.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Security.AccessControl.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Security.Principal.Windows.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Text.Encodings.Web.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Text.Json.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.ValueTuple.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\Microsoft.Win32.Registry.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.Asio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.Core.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.Lame.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.Midi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.Wasapi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.WinForms.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\NAudio.WinMM.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Buffers.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.IO.Pipelines.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Memory.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Numerics.Vectors.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Security.AccessControl.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Security.Principal.Windows.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Text.Encodings.Web.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Text.Json.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\bin\Debug\System.ValueTuple.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\SongForge.csproj.AssemblyReference.cache
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\SongForge.csproj.SuggestedBindingRedirects.cache
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\MusicCreate.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\InstrumentsSelectWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\MainWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\Pages\ProjectsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\Pages\SongsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\PlaySynthesizerWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\ProjectCreateWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\SettingsWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\App.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\MusicCreate_MarkupCompile.cache
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\MusicCreate_MarkupCompile.lref
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\InstrumentsSelectWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\MainWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\Pages\ProjectsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\Pages\SongsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\PlaySynthesizerWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\ProjectCreateWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\SettingsWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\MusicCreate.g.resources
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\MusicCreate.Properties.Resources.resources
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\SongForge.csproj.GenerateResource.cache
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\SongForge.csproj.CoreCompileInputs.cache
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\SongForge.csproj.Up2Date
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\MusicCreate.exe
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия\obj\Debug\MusicCreate.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\libmp3lame.32.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\libmp3lame.64.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\MusicCreate.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\MusicCreate.exe
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\MusicCreate.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\Microsoft.Win32.Registry.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.Asio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.Core.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.Lame.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.Midi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.Wasapi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.WinForms.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.WinMM.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Buffers.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.IO.Pipelines.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Memory.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Numerics.Vectors.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Security.AccessControl.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Security.Principal.Windows.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Text.Encodings.Web.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Text.Json.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.ValueTuple.dll
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\Microsoft.Win32.Registry.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.Asio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.Core.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.Lame.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.Midi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.Wasapi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.WinForms.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\NAudio.WinMM.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Buffers.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.IO.Pipelines.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Memory.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Numerics.Vectors.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Security.AccessControl.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Security.Principal.Windows.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Text.Encodings.Web.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Text.Json.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\bin\Debug\System.ValueTuple.xml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\SongForge.csproj.AssemblyReference.cache
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\SongForge.csproj.SuggestedBindingRedirects.cache
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\MusicCreate.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\InstrumentsSelectWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\MainWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\Pages\ProjectsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\Pages\SongsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\PlaySynthesizerWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\ProjectCreateWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\SettingsWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\App.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\MusicCreate_MarkupCompile.cache
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\MusicCreate_MarkupCompile.lref
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\InstrumentsSelectWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\MainWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\Pages\ProjectsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\Pages\SongsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\PlaySynthesizerWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\ProjectCreateWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\SettingsWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\MusicCreate.g.resources
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\MusicCreate.Properties.Resources.resources
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\SongForge.csproj.GenerateResource.cache
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\SongForge.csproj.CoreCompileInputs.cache
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\SongForge.csproj.Up2Date
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\MusicCreate.exe
+D:\дз\4 курс\!Диплом\Диплом проект\MusicCreate1.41 — копия — копия\obj\Debug\MusicCreate.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\SongForge.csproj.AssemblyReference.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\SongForge.csproj.SuggestedBindingRedirects.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\InstrumentsSelectWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\MainWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\Pages\ProjectsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\Pages\SongsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\PlaySynthesizerWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\ProjectCreateWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\SettingsWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\App.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\libmp3lame.32.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\libmp3lame.64.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\Microsoft.Win32.Registry.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.Asio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.Core.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.Lame.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.Midi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.Wasapi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.WinForms.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.WinMM.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Buffers.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.IO.Pipelines.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Memory.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Numerics.Vectors.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Security.AccessControl.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Security.Principal.Windows.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Text.Encodings.Web.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Text.Json.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.ValueTuple.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\Microsoft.Win32.Registry.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.Asio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.Core.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.Lame.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.Midi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.Wasapi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.WinForms.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\NAudio.WinMM.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Buffers.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.IO.Pipelines.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Memory.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Numerics.Vectors.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Security.AccessControl.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Security.Principal.Windows.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Text.Encodings.Web.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Text.Json.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\System.ValueTuple.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\InstrumentsSelectWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\MainWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\Pages\ProjectsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\Pages\SongsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\PlaySynthesizerWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\ProjectCreateWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\SettingsWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\SongForge.csproj.GenerateResource.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\SongForge.csproj.CoreCompileInputs.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\SongForge.csproj.Up2Date
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\libmp3lame.32.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\libmp3lame.64.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\MusicCreate.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\MusicCreate.exe
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\MusicCreate.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\Microsoft.Win32.Registry.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.Asio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.Core.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.Lame.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.Midi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.Wasapi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.WinForms.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.WinMM.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Buffers.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.IO.Pipelines.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Memory.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Numerics.Vectors.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Security.AccessControl.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Security.Principal.Windows.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Text.Encodings.Web.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Text.Json.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.ValueTuple.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\Microsoft.Win32.Registry.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.Asio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.Core.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.Lame.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.Midi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.Wasapi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.WinForms.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\NAudio.WinMM.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Buffers.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.IO.Pipelines.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Memory.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Numerics.Vectors.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Security.AccessControl.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Security.Principal.Windows.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Text.Encodings.Web.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Text.Json.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\bin\Debug\System.ValueTuple.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\SongForge.csproj.AssemblyReference.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\SongForge.csproj.SuggestedBindingRedirects.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\MusicCreate.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\InstrumentsSelectWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\MainWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\Pages\ProjectsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\Pages\SongsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\PlaySynthesizerWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\ProjectCreateWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\SettingsWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\App.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\MusicCreate_MarkupCompile.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\MusicCreate_MarkupCompile.lref
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\InstrumentsSelectWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\MainWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\Pages\ProjectsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\Pages\SongsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\PlaySynthesizerWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\ProjectCreateWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\SettingsWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\MusicCreate.g.resources
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\MusicCreate.Properties.Resources.resources
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\SongForge.csproj.GenerateResource.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\SongForge.csproj.CoreCompileInputs.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\SongForge.csproj.Up2Date
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\MusicCreate.exe
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge — копия\obj\Debug\MusicCreate.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\SongForge.csproj.AssemblyReference.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\SongForge.csproj.SuggestedBindingRedirects.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\InstrumentsSelectWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\MainWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\Pages\ProjectsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\Pages\SongsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\PlaySynthesizerWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\ProjectCreateWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\SettingsWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\App.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\libmp3lame.32.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\libmp3lame.64.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\Microsoft.Win32.Registry.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.Asio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.Core.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.Lame.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.Midi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.Wasapi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.WinForms.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.WinMM.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Buffers.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.IO.Pipelines.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Memory.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Numerics.Vectors.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Security.AccessControl.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Security.Principal.Windows.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Text.Encodings.Web.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Text.Json.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.ValueTuple.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\Microsoft.Win32.Registry.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.Asio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.Core.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.Lame.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.Midi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.Wasapi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.WinForms.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\NAudio.WinMM.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Buffers.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.IO.Pipelines.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Memory.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Numerics.Vectors.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Security.AccessControl.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Security.Principal.Windows.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Text.Encodings.Web.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Text.Json.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\System.ValueTuple.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\InstrumentsSelectWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\MainWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\Pages\ProjectsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\Pages\SongsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\PlaySynthesizerWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\ProjectCreateWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\SettingsWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\SongForge.csproj.GenerateResource.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\SongForge.csproj.CoreCompileInputs.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\SongForge.csproj.Up2Date
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\SongForge.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\SongForge.exe
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\bin\Debug\SongForge.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\SongForge.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\SongForge_MarkupCompile.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\SongForge_MarkupCompile.lref
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\SongForge.g.resources
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\SongForge.Properties.Resources.resources
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\SongForge.exe
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.1 — копия\obj\Debug\SongForge.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\libmp3lame.32.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\libmp3lame.64.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\SongForge.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\SongForge.exe
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\SongForge.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\Microsoft.Win32.Registry.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.Asio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.Core.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.Lame.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.Midi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.Wasapi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.WinForms.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.WinMM.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Buffers.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.IO.Pipelines.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Memory.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Numerics.Vectors.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Security.AccessControl.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Security.Principal.Windows.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Text.Encodings.Web.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Text.Json.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.ValueTuple.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\Microsoft.Win32.Registry.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.Asio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.Core.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.Lame.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.Midi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.Wasapi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.WinForms.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\NAudio.WinMM.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Buffers.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.IO.Pipelines.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Memory.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Numerics.Vectors.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Security.AccessControl.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Security.Principal.Windows.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Text.Encodings.Web.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Text.Json.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\bin\Debug\System.ValueTuple.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\SongForge.csproj.AssemblyReference.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\SongForge.csproj.SuggestedBindingRedirects.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\SongForge.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\InstrumentsSelectWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\MainWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\Pages\ProjectsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\Pages\SongsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\PlaySynthesizerWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\ProjectCreateWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\SettingsWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\App.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\SongForge_MarkupCompile.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\SongForge_MarkupCompile.lref
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\InstrumentsSelectWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\MainWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\Pages\ProjectsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\Pages\SongsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\PlaySynthesizerWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\ProjectCreateWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\SettingsWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\SongForge.g.resources
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\SongForge.Properties.Resources.resources
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\SongForge.csproj.GenerateResource.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\SongForge.csproj.CoreCompileInputs.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\SongForge.csproj.Up2Date
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\SongForge.exe
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2\obj\Debug\SongForge.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\libmp3lame.32.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\libmp3lame.64.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\SongForge.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\SongForge.exe
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\SongForge.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\Microsoft.Win32.Registry.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.Asio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.Core.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.Lame.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.Midi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.Wasapi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.WinForms.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.WinMM.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Buffers.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.IO.Pipelines.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Memory.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Numerics.Vectors.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Security.AccessControl.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Security.Principal.Windows.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Text.Encodings.Web.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Text.Json.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.ValueTuple.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\Microsoft.Win32.Registry.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.Asio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.Core.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.Lame.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.Midi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.Wasapi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.WinForms.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\NAudio.WinMM.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Buffers.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.IO.Pipelines.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Memory.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Numerics.Vectors.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Security.AccessControl.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Security.Principal.Windows.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Text.Encodings.Web.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Text.Json.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\bin\Debug\System.ValueTuple.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\SongForge.csproj.AssemblyReference.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\SongForge.csproj.SuggestedBindingRedirects.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\SongForge.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\InstrumentsSelectWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\MainWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\Pages\ProjectsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\Pages\SongsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\PlaySynthesizerWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\ProjectCreateWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\SettingsWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\App.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\SongForge_MarkupCompile.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\SongForge_MarkupCompile.lref
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\InstrumentsSelectWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\MainWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\Pages\ProjectsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\Pages\SongsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\PlaySynthesizerWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\ProjectCreateWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\SettingsWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\SongForge.g.resources
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\SongForge.Properties.Resources.resources
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\SongForge.csproj.GenerateResource.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\SongForge.csproj.CoreCompileInputs.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\SongForge.csproj.Up2Date
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\SongForge.exe
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — микшер\obj\Debug\SongForge.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\libmp3lame.32.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\libmp3lame.64.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\SongForge.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\SongForge.exe
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\SongForge.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\Microsoft.Win32.Registry.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.Asio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.Core.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.Lame.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.Midi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.Wasapi.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.WinForms.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.WinMM.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Buffers.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.IO.Pipelines.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Memory.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Numerics.Vectors.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Security.AccessControl.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Security.Principal.Windows.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Text.Encodings.Web.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Text.Json.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.ValueTuple.dll
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\Microsoft.Win32.Registry.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.Asio.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.Core.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.Lame.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.Midi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.Wasapi.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.WinForms.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\NAudio.WinMM.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Buffers.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.IO.Pipelines.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Memory.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Numerics.Vectors.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Security.AccessControl.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Security.Principal.Windows.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Text.Encodings.Web.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Text.Json.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\bin\Debug\System.ValueTuple.xml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\SongForge.csproj.AssemblyReference.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\SongForge.csproj.SuggestedBindingRedirects.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\SongForge.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\InstrumentsSelectWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\MainWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\Pages\ProjectsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\Pages\SongsListPage.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\PlaySynthesizerWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\ProjectCreateWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\SettingsWindow.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\App.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\SongForge_MarkupCompile.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\SongForge_MarkupCompile.lref
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\InstrumentsSelectWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\MainWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\Pages\ProjectsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\Pages\SongsListPage.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\PlaySynthesizerWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\ProjectCreateWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\SettingsWindow.baml
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\SongForge.g.resources
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\SongForge.Properties.Resources.resources
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\SongForge.csproj.GenerateResource.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\SongForge.csproj.CoreCompileInputs.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\SongForge.csproj.Up2Date
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\SongForge.exe
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge0.2 — синтезатор\obj\Debug\SongForge.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\SongForge.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\SongForge.exe
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\bin\Debug\SongForge.pdb
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\SongForge.exe.config
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\SongForge_MarkupCompile.cache
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\SongForge_MarkupCompile.lref
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\SongForge.g.resources
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\SongForge.Properties.Resources.resources
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\SongForge.exe
+D:\дз\4 курс\!Диплом\Диплом проект\SongForge\obj\Debug\SongForge.pdb
